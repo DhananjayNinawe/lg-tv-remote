@@ -120,3 +120,5 @@ h3 { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spa
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .grid button { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .grid p { grid-column: 1 / -1; color: var(--muted); font-size: 14px; }
+.banner { margin-bottom: 14px; padding: 10px 14px; border: 1px solid var(--accent); border-radius: 14px; font-size: 14px; }
+.banner a { color: #ff8ab5; }
