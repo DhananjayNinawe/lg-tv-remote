@@ -31,3 +31,7 @@ On a computer: arrow keys, Enter, Backspace (back), Esc (exit), Home, +, -, M an
 Anyone on your Wi-Fi who opens the page can control the TV. Do not expose the port to the internet.
 
 Not affiliated with or endorsed by LG Electronics.
+
+## License
+
+[MIT](LICENSE)
